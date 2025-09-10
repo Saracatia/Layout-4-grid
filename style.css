@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.grid2col_2-1{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+.grid2col_1-1{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+@media (min-width:800px){
+.grid2col_2-1{
+grid-template-columns: repeat(3,1fr);
+gap: 20px;
+align-items: start;
+}
+.grid2col_1-1{
+    display: contents;
+}
+.text {
+    order: 1;
+}
+.imgbox{
+    order:2;
+}
+.extra{
+   order:3;  
+}
+}
